@@ -1,23 +1,35 @@
-Simon Says Game
+# Simon Game
 
-This is a browser-based clone of the classic **Simon Game**, built with vanilla **HTML**, **CSS**, and **JavaScript**.
+A browser-based memory game made with HTML, CSS and vanilla JavaScript. Repeat the growing color sequence and try to beat your current high score.
 
-✨ Features
-- 🎨 **Night mode toggle** — Switch between day and night with a sleek sliding switch (🌙/☀)
-- 🖥️ **Responsive design** — Play on desktop or mobile (buttons resize automatically)
-- 🔊 **Meme sounds on loss** — A set of meme audio clips play as you fail (for extra fun!)
-- 🌟 **Clean UI** — Gradient animated credit text, fixed footer, and color animations
-- 🔥 **No frameworks** — Pure HTML/CSS/JS
+[Play the game](https://aazamkhan007.github.io/Simon-Game/)
 
-🚀 How to run
-- Clone or download the repo
-- Open `index.html` in your browser
-- Play and enjoy!
+## Gameplay
 
-🎧 Sounds
-Add your own meme sound files into the project directory (e.g., `lose 1.mp3`, `lose 2.mp3`, ...)
+1. Press any key on desktop, or tap the screen on mobile to start.
+2. Watch the newly highlighted color and remember the sequence.
+3. Click or tap the colors in the correct order.
+4. Complete a sequence to advance to the next level.
 
----
+A wrong choice ends the round; the high score is tracked for the current session.
 
-💻 Live Link
-👉 https://aazamkhan007.github.io/Simon-Game/
+## Features
+
+- Randomized, progressively longer sequences
+- Keyboard or touch start and responsive game controls
+- Light/dark mode toggle
+- Level tracking, in-session high score and visual feedback
+- Audio feedback
+
+## Run locally
+
+```bash
+git clone https://github.com/AazamKhan007/Simon-Game.git
+cd Simon-Game
+```
+
+Open `index.html` in a browser. No frameworks or package installation are required.
+
+## License
+
+[Apache License 2.0](LICENSE) for source code. Third-party media remains subject to its respective rights.
